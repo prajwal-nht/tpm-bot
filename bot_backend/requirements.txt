@@ -1,0 +1,15 @@
+# Core dependencies - using versions with pre-built wheels
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-dotenv>=1.0.0
+openai>=1.12.0
+gitpython>=3.1.41
+pyjwt>=2.8.0
+cryptography>=42.0.0
+requests>=2.31.0
+
+# Pydantic - let pip resolve compatible version
+pydantic>=2.0.0
+
+# ChromaDB - optional, install separately if needed
+# chromadb>=0.4.22
